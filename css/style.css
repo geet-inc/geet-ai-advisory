@@ -183,6 +183,25 @@ p,li,dd{text-wrap:pretty;}
 .ph{background:var(--color-placeholder);border-radius:var(--radius-sm);height:440px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s2);color:var(--color-placeholder-text);}
 .ph .icon{width:80px;height:80px;stroke-width:1.5;}
 .ph-label{font-size:var(--slide-text-caption);letter-spacing:0.1em;}
+.nt{border:1px solid #E9E9E7;border-radius:var(--radius-sm);background:#FFFFFF;padding:28px 32px 12px;overflow:hidden;color:#37352F;font-family:var(--font-ja, inherit);}
+.nt-title{display:flex;align-items:center;gap:12px;font-size:32px;font-weight:700;letter-spacing:0.01em;}
+.nt-icon{font-size:30px;line-height:1;}
+.nt-views{display:flex;align-items:center;gap:22px;margin-top:18px;border-bottom:1px solid #E9E9E7;font-size:16px;color:#787774;}
+.nt-views span{padding:8px 0;}
+.nt-views .is-active{color:#37352F;font-weight:500;box-shadow:inset 0 -2px 0 #37352F;}
+.nt-views .nt-search{margin-left:auto;}
+.nt-table{width:100%;border-collapse:collapse;font-size:16px;}
+.nt-table th{text-align:left;font-weight:400;color:#787774;padding:10px 10px;border-bottom:1px solid #E9E9E7;white-space:nowrap;}
+.nt-table td{padding:11px 10px;border-bottom:1px solid #EFEFED;white-space:nowrap;}
+.nt-table th + th,.nt-table td + td{border-left:1px solid #EFEFED;}
+.nt-table th:first-child,.nt-table td:first-child{padding-left:0;}
+.nt-name{font-weight:500;display:flex;align-items:center;gap:8px;}
+.nt-doc{width:16px;height:16px;fill:none;stroke:#9B9A97;stroke-width:1.2;flex-shrink:0;}
+.nt-sub{color:#787774;}
+.nt-tag{display:inline-block;font-size:14px;padding:2px 8px;border-radius:4px;}
+.t-gray{background:#EDEDEB;color:#5A5955;}
+.t-blue{background:#E6EFF7;color:#005BAA;}
+.t-navy{background:#D3E2F0;color:#0B3F73;}
 .chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:var(--s4);}
 .chip{font-size:var(--slide-text-caption);font-weight:500;letter-spacing:0.02em;color:var(--color-accent);background:var(--color-accent-soft);border-radius:9999px;padding:10px 20px;white-space:nowrap;}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:var(--s3);}
@@ -275,3 +294,5 @@ p,li,dd{text-wrap:pretty;}
 
 /* 長めの左揃え段落は文字単位で折り返す（文節折返しだと行末が大きく凸凹になるため） */
 .ac-text,.two-text,.statement-sub{word-break:normal;text-wrap:wrap;}
+
+.nt-table tbody tr:last-child td{border-bottom:none;}

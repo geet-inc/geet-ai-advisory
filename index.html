@@ -210,8 +210,21 @@
       </div>
       <div class="ac-right">
         <div class="ac-card">
-          <!-- 画面イメージ：Notion 等の Wiki スクショに差し替え（.ph を <img> に置換） -->
-          <div class="ph"><svg class="icon"><use href="#i-image"/></svg><span class="ph-label">画面イメージ（準備中）</span></div>
+          <!-- 画面イメージ：Notion のデータベース風の社内Wiki（HTMLで描画したダミー） -->
+          <div class="nt" aria-label="社内Wikiの画面イメージ">
+            <div class="nt-title"><span class="nt-icon">📘</span>社内Wiki</div>
+            <div class="nt-views"><span class="is-active">すべてのページ</span><span>カテゴリ別</span><span>最近の更新</span><span class="nt-search">検索</span></div>
+            <table class="nt-table">
+              <thead><tr><th>名前</th><th>カテゴリ</th><th>更新者</th><th>最終更新</th></tr></thead>
+              <tbody>
+                <tr><td class="nt-name"><svg class="nt-doc" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>新しく入った方へ（オンボーディング）</td><td><span class="nt-tag t-gray">社内ルール</span></td><td class="nt-sub">管理部</td><td class="nt-sub">11月28日</td></tr>
+                <tr><td class="nt-name"><svg class="nt-doc" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>受注から納品までの流れ</td><td><span class="nt-tag t-blue">業務マニュアル</span></td><td class="nt-sub">営業部</td><td class="nt-sub">11月26日</td></tr>
+                <tr><td class="nt-name"><svg class="nt-doc" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>見積書・請求書の作り方</td><td><span class="nt-tag t-blue">業務マニュアル</span></td><td class="nt-sub">管理部</td><td class="nt-sub">11月21日</td></tr>
+                <tr><td class="nt-name"><svg class="nt-doc" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>顧客対応でよくある質問</td><td><span class="nt-tag t-navy">ナレッジ</span></td><td class="nt-sub">営業部</td><td class="nt-sub">11月18日</td></tr>
+                <tr><td class="nt-name"><svg class="nt-doc" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 1.5h5l3 3v10H4z"/><path d="M9 1.5v3h3"/></svg>AIツールの使い方ガイド</td><td><span class="nt-tag t-navy">ナレッジ</span></td><td class="nt-sub">企画部</td><td class="nt-sub">11月14日</td></tr>
+              </tbody>
+            </table>
+          </div>
           <div class="chips"><span class="chip">情報の棚卸し</span><span class="chip">データベース設計</span><span class="chip">社内Wiki構築</span><span class="chip">運用ルールづくり</span></div>
         </div>
       </div>
