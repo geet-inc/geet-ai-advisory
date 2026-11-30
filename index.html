@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI顧問サービスのご提案｜株式会社Geet</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== SVG sprite: ロゴ＋線アイコン（stroke 2px / currentColor） ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="geet-logo" viewBox="0 0 354 100">
+    <path d="M325.403 100C322.162 100 319.183 99.2115 316.468 97.6347C313.84 95.9702 311.737 93.8239 310.16 91.1958C308.583 88.5677 307.795 85.6329 307.795 82.3916V0H323.432V23.7845H353.918V39.4218H323.432V81.8659C323.432 82.5668 323.651 83.18 324.089 83.7056C324.615 84.1437 325.228 84.3627 325.929 84.3627H353.918V100H325.403Z" fill="currentColor"/>
+    <path d="M227.587 100.001C224.346 100.001 221.411 99.2122 218.783 97.6353C216.155 95.9709 214.008 93.8246 212.344 91.1964C210.767 88.5683 209.979 85.6336 209.979 82.3922V41.3936C209.979 38.1522 210.767 35.2175 212.344 32.5894C214.008 29.9612 216.155 27.8587 218.783 26.2819C221.411 24.6174 224.346 23.7852 227.587 23.7852H269.768C273.097 23.7852 276.076 24.6174 278.704 26.2819C281.332 27.8587 283.434 29.9612 285.011 32.5894C286.588 35.2175 287.377 38.1522 287.377 41.3936V69.7773H225.616V81.8666C225.616 82.5675 225.835 83.1807 226.273 83.7063C226.798 84.1443 227.412 84.3633 228.113 84.3633H287.377V100.001H227.587ZM225.616 55.454H271.739V41.9192C271.739 41.2184 271.477 40.6489 270.951 40.2109C270.513 39.6853 269.943 39.4225 269.243 39.4225H228.113C227.412 39.4225 226.798 39.6853 226.273 40.2109C225.835 40.6489 225.616 41.2184 225.616 41.9192V55.454Z" fill="currentColor"/>
+    <path d="M132.601 100.001C129.359 100.001 126.425 99.2122 123.796 97.6353C121.168 95.9709 119.022 93.8246 117.357 91.1964C115.781 88.5683 114.992 85.6336 114.992 82.3922V41.3936C114.992 38.1522 115.781 35.2175 117.357 32.5894C119.022 29.9612 121.168 27.8587 123.796 26.2819C126.425 24.6174 129.359 23.7852 132.601 23.7852H174.782C178.111 23.7852 181.089 24.6174 183.718 26.2819C186.346 27.8587 188.448 29.9612 190.025 32.5894C191.602 35.2175 192.39 38.1522 192.39 41.3936V69.7773H130.63V81.8666C130.63 82.5675 130.849 83.1807 131.287 83.7063C131.812 84.1443 132.425 84.3633 133.126 84.3633H192.39V100.001H132.601ZM130.63 55.454H176.753V41.9192C176.753 41.2184 176.49 40.6489 175.965 40.2109C175.527 39.6853 174.957 39.4225 174.256 39.4225H133.126C132.425 39.4225 131.812 39.6853 131.287 40.2109C130.849 40.6489 130.63 41.2184 130.63 41.9192V55.454Z" fill="currentColor"/>
+    <path d="M17.7398 100.001C14.4985 100.001 11.5199 99.2126 8.8042 97.6357C6.08848 96.0588 3.94218 93.9125 2.36531 91.1968C0.788437 88.4811 0 85.5025 0 82.2612V23.1285C0 19.8871 0.788437 16.9086 2.36531 14.1929C3.94218 11.4771 6.08848 9.33085 8.8042 7.75398C11.5199 6.17711 14.4985 5.38867 17.7398 5.38867H76.8725C80.1139 5.38867 83.0486 6.17711 85.6767 7.75398C88.3924 9.33085 90.5387 11.4771 92.1156 14.1929C93.7801 16.9086 94.6123 19.8871 94.6123 23.1285V29.5674H78.7122V23.6541C78.7122 22.9533 78.4494 22.3838 77.9238 21.9458C77.4858 21.5078 76.9601 21.2888 76.3469 21.2888H18.134C17.5208 21.2888 16.9514 21.5078 16.4258 21.9458C15.9877 22.3838 15.7687 22.9533 15.7687 23.6541V81.7356C15.7687 82.4364 15.9877 83.0058 16.4258 83.4439C16.9514 83.8819 17.5208 84.1009 18.134 84.1009H76.3469C76.9601 84.1009 77.4858 83.8819 77.9238 83.4439C78.4494 83.0058 78.7122 82.4364 78.7122 81.7356V63.2073H56.8988V47.3072H94.6123V82.2612C94.6123 85.5025 93.7801 88.4811 92.1156 91.1968C90.5387 93.9125 88.3924 96.0588 85.6767 97.6357C83.0486 99.2126 80.1139 100.001 76.8725 100.001H17.7398Z" fill="currentColor"/>
+  </symbol>
+  <symbol id="i-compass" viewBox="0 0 48 48"><circle cx="24" cy="24" r="18"/><path d="M31 17l-4.5 9.5L17 31l4.5-9.5z"/></symbol>
+  <symbol id="i-docs" viewBox="0 0 48 48"><rect x="5" y="9" width="16" height="20" rx="2"/><rect x="27" y="5" width="16" height="20" rx="2"/><rect x="16" y="27" width="16" height="16" rx="2"/></symbol>
+  <symbol id="i-apps" viewBox="0 0 48 48"><rect x="7" y="7" width="14" height="14" rx="3"/><rect x="27" y="7" width="14" height="14" rx="3" stroke-dasharray="3 3"/><rect x="7" y="27" width="14" height="14" rx="3" stroke-dasharray="3 3"/><rect x="27" y="27" width="14" height="14" rx="3" stroke-dasharray="3 3"/></symbol>
+  <symbol id="i-person-q" viewBox="0 0 48 48"><circle cx="17" cy="18" r="6"/><path d="M5 41c0-7 5.4-12 12-12s12 5 12 12"/><path d="M32 6h10a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4l-4 3.5V18h-2a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-db" viewBox="0 0 48 48"><ellipse cx="24" cy="11" rx="14" ry="5"/><path d="M10 11v26c0 2.8 6.3 5 14 5s14-2.2 14-5V11"/><path d="M10 24c0 2.8 6.3 5 14 5s14-2.2 14-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 48 48"><path d="M5 9a3 3 0 0 1 3-3h20a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3H15l-7 6v-6a3 3 0 0 1-3-3z"/><path d="M36 15h4a3 3 0 0 1 3 3v12a3 3 0 0 1-3 3v6l-7-6H22a3 3 0 0 1-3-3v-2"/></symbol>
+  <symbol id="i-shift" viewBox="0 0 48 48"><path d="M5 42h9v-9h9v-9h9v-9h4"/><path d="M30 9l9-4-1 10"/><path d="M39 5L28 18"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 48 48"><rect x="6" y="9" width="36" height="32" rx="3"/><path d="M6 18h36M16 5v8M32 5v8"/><path d="M14 26h4M22 26h4M30 26h4M14 33h4M22 33h4"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 48 48"><rect x="10" y="10" width="28" height="20" rx="2"/><path d="M5 38h38l-3-8H8z"/></symbol>
+  <symbol id="i-road" viewBox="0 0 48 48"><path d="M10 42c0-8 14-8 14-15S10 20 10 12"/><circle cx="10" cy="9" r="3"/><path d="M30 26V6l11 5-11 5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 48 48"><path d="M24 12c-4-3-10-4-17-3v28c7-1 13 0 17 3 4-3 10-4 17-3V9c-7-1-13 0-17 3z"/><path d="M24 12v28"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 48 48"><path d="M24 5l15 6v11c0 10-6.5 17-15 21C15.5 39 9 32 9 22V11z"/><path d="M17 23l5 5 9-10"/></symbol>
+  <symbol id="i-report" viewBox="0 0 48 48"><path d="M11 5h18l9 9v29H11z"/><path d="M29 5v9h9"/><path d="M18 36v-6M25 36v-11M32 36v-8"/></symbol>
+  <symbol id="i-proto" viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="28" rx="3"/><path d="M5 15h38"/><path d="M25 22l12 5-5 2-2 5z"/></symbol>
+  <symbol id="i-minutes" viewBox="0 0 48 48"><path d="M11 5h18l9 9v29H11z"/><path d="M29 5v9h9"/><path d="M18 23h13M18 29h13M18 35h8"/></symbol>
+  <symbol id="i-yen" viewBox="0 0 48 48"><path d="M11 5h18l9 9v29H11z"/><path d="M29 5v9h9"/><path d="M19 21l5.5 7 5.5-7M24.5 28v9M19.5 30.5h10M19.5 34.5h10"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 48 48"><path d="M6 6v36h36"/><path d="M12 32l9-10 7 6 12-14"/></symbol>
+  <symbol id="i-nodes" viewBox="0 0 48 48"><circle cx="10" cy="24" r="5"/><circle cx="38" cy="11" r="5"/><circle cx="38" cy="37" r="5"/><path d="M14.5 22l19-9M14.5 26l19 9"/></symbol>
+  <symbol id="i-select" viewBox="0 0 48 48"><rect x="6" y="6" width="36" height="36" rx="4"/><path d="M13 17l4 4 7-8M29 17h7M13 31l4 4 7-8M29 31h7"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 48 48"><path d="M18 35h12M19.5 41h9"/><path d="M24 5a12 12 0 0 0-7 21.7c1.3 1 2 2.5 2 4.3h10c0-1.8.7-3.3 2-4.3A12 12 0 0 0 24 5z"/></symbol>
+  <symbol id="i-search" viewBox="0 0 48 48"><circle cx="21" cy="21" r="13"/><path d="M31 31l11 11"/></symbol>
+  <symbol id="i-check" viewBox="0 0 48 48"><path d="M10 25l9 9 19-20"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 48 48"><path d="M12 24h24"/></symbol>
+  <symbol id="i-image" viewBox="0 0 48 48"><rect x="5" y="8" width="38" height="32" rx="3"/><circle cx="17" cy="19" r="4"/><path d="M5 34l11-10 9 8 6-5 12 10"/></symbol>
+</svg>
+
+<div class="deck">
+
+  <!-- ============ 01 表紙（Cover） ============ -->
+  <section class="slide" data-slide="1" data-nopno>
+    <div class="cover">
+      <svg class="cover-logo" viewBox="0 0 354 100" role="img" aria-label="Geet"><use href="#geet-logo"/></svg>
+      <!-- 宛名：個別提案時に社名を差し替える -->
+      <p class="cover-to">〇〇〇〇株式会社 御中</p>
+      <div class="cover-text">
+        <p class="cover-eyebrow">AI ADVISORY</p>
+        <h1 class="cover-title" id="coverTitle">AI顧問サービスのご提案</h1>
+        <span class="cover-rule" id="coverRule"></span>
+        <p class="cover-company">株式会社Geet</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 02 目次（Standard） ============ -->
+  <section class="slide" data-slide="2">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">CONTENTS</div>
+        <div class="sec-jp"><span class="dot"></span>目次</div>
+      </div>
+      <div class="body">
+        <ol class="toc">
+          <li class="toc-row"><span class="toc-num">01</span><span class="toc-label">こんなお悩みはありませんか</span></li>
+          <li class="toc-row"><span class="toc-num">02</span><span class="toc-label">AI顧問とは</span></li>
+          <li class="toc-row"><span class="toc-num">03</span><span class="toc-label">支援内容</span></li>
+          <li class="toc-row"><span class="toc-num">04</span><span class="toc-label">関わり方</span></li>
+          <li class="toc-row"><span class="toc-num">05</span><span class="toc-label">Geetの強み</span></li>
+          <li class="toc-row"><span class="toc-num">06</span><span class="toc-label">進め方</span></li>
+          <li class="toc-row"><span class="toc-num">07</span><span class="toc-label">料金</span></li>
+          <li class="toc-row"><span class="toc-num">08</span><span class="toc-label">よくあるご質問</span></li>
+          <li class="toc-row"><span class="toc-num">09</span><span class="toc-label">このあとの流れ</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 03 こんなお悩みはありませんか（Card Grid 2×2） ============ -->
+  <section class="slide" data-slide="3">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">ISSUES</div>
+        <div class="sec-jp"><span class="dot"></span>こんなお悩みはありませんか</div>
+      </div>
+      <div class="body">
+        <div class="cards cards-2x2">
+          <div class="card issue">
+            <div class="issue-icon"><svg class="icon"><use href="#i-compass"/></svg></div>
+            <div><h3 class="card-title">何から始めればいいか分からない</h3><p class="card-text">AIを活用したいが、自社のどの業務に使えるのか判断がつかない。</p></div>
+          </div>
+          <div class="card issue">
+            <div class="issue-icon"><svg class="icon"><use href="#i-docs"/></svg></div>
+            <div><h3 class="card-title">社内の情報が散らばっている</h3><p class="card-text">資料やノウハウが人やツールごとに分かれ、探すだけで時間がかかる。</p></div>
+          </div>
+          <div class="card issue">
+            <div class="issue-icon"><svg class="icon"><use href="#i-apps"/></svg></div>
+            <div><h3 class="card-title">導入しても定着しない</h3><p class="card-text">ツールを契約したものの、一部の人しか使っておらず現場に根づかない。</p></div>
+          </div>
+          <div class="card issue">
+            <div class="issue-icon"><svg class="icon"><use href="#i-person-q"/></svg></div>
+            <div><h3 class="card-title">気軽に相談できる相手がいない</h3><p class="card-text">社内にAIに詳しい人がおらず、判断を外部の情報に頼るしかない。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 04 AI顧問とは（Statement） ============ -->
+  <section class="slide" data-slide="4">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">ABOUT</div>
+        <div class="sec-jp"><span class="dot"></span>AI顧問とは</div>
+      </div>
+      <div class="body">
+        <div class="statement">
+          <div>
+            <h2 class="statement-title">AIを、<br>事業で使える<span class="accent">仕組み</span>に。</h2>
+            <p class="statement-sub">AI顧問は、毎週の定例を通じて、御社のAI活用を継続的に支えるサービスです。ツールの使い方を教えて終わりにするのではなく、業務の整理から社内の情報基盤づくり、試作による検証までを一緒に進め、AIが日々の仕事に組み込まれた状態をつくります。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 05 こんな会社に向いています（Comparison） ============ -->
+  <section class="slide" data-slide="5">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">FIT CHECK</div>
+        <div class="sec-jp"><span class="dot"></span>こんな会社に向いています</div>
+      </div>
+      <div class="body">
+        <div class="compare compare-5">
+          <div class="ccard is-primary">
+            <div class="ccard-head">向いている会社</div>
+            <ul class="ccard-list">
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>AIを業務に取り入れたいが、進め方が定まっていない</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>社内の情報やノウハウを整理し、誰でも使える形にしたい</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>外注に頼り切らず、社内でAIを使いこなせるようになりたい</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>試作で効果を確かめてから、本格的な開発を判断したい</li>
+            </ul>
+          </div>
+          <div class="ccard is-sub">
+            <div class="ccard-head">合わないかもしれない会社</div>
+            <ul class="ccard-list">
+              <li><span class="mark"><svg class="icon"><use href="#i-minus"/></svg></span>短期間で大きな成果だけを求めている</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-minus"/></svg></span>社内で検討や判断に時間を割くことが難しい</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 3つの支援領域（Card Grid） ============ -->
+  <section class="slide" data-slide="6">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">SERVICE</div>
+        <div class="sec-jp"><span class="dot"></span>支援内容</div>
+      </div>
+      <div class="body">
+        <h2 class="page-title">3つの<span class="accent">支援領域</span></h2>
+        <div class="cards cards-3">
+          <div class="card vcard">
+            <div class="vcard-no">01</div>
+            <h3 class="card-title">データベース・<br>社内Wikiの整備</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-db"/></svg></div>
+            <p class="card-text">散らばった情報を集約し、人もAIも参照できる社内の知識基盤をつくります。</p>
+          </div>
+          <div class="card vcard">
+            <div class="vcard-no">02</div>
+            <h3 class="card-title">AI活用の<br>相談・壁打ち</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-chat"/></svg></div>
+            <p class="card-text">ツール選定から活用アイデア、社内ルールづくりまで、AIに関する相談に応えます。</p>
+          </div>
+          <div class="card vcard">
+            <div class="vcard-no">03</div>
+            <h3 class="card-title">AI化への<br>シフト支援</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-shift"/></svg></div>
+            <p class="card-text">業務を棚卸しし、AIに任せる範囲を決めて、試作・導入・定着まで伴走します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 07 01 データベース・社内Wikiの整備（Abstract⇆Concrete） ============ -->
+  <section class="slide" data-slide="7">
+    <div class="ac">
+      <div class="ac-left">
+        <div class="sec-head">
+          <div class="sec-en">SERVICE</div>
+          <div class="sec-jp"><span class="dot"></span>支援内容</div>
+        </div>
+        <div class="body">
+          <div class="ac-label"><span class="num">01</span>データベース・社内Wikiの整備</div>
+          <h2 class="ac-title">情報を、<span class="accent">資産</span>に変える。</h2>
+          <p class="ac-text">業務マニュアル・顧客情報・ナレッジなど、社内に散らばった情報を整理し、検索しやすく更新しやすい形にまとめます。整った情報はAIが参照する土台にもなります。</p>
+        </div>
+      </div>
+      <div class="ac-right">
+        <div class="ac-card">
+          <!-- 画面イメージ：Notion 等の Wiki スクショに差し替え（.ph を <img> に置換） -->
+          <div class="ph"><svg class="icon"><use href="#i-image"/></svg><span class="ph-label">画面イメージ（準備中）</span></div>
+          <div class="chips"><span class="chip">情報の棚卸し</span><span class="chip">データベース設計</span><span class="chip">社内Wiki構築</span><span class="chip">運用ルールづくり</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 08 02 AI活用の相談・壁打ち（Abstract⇆Concrete） ============ -->
+  <section class="slide" data-slide="8">
+    <div class="ac">
+      <div class="ac-left">
+        <div class="sec-head">
+          <div class="sec-en">SERVICE</div>
+          <div class="sec-jp"><span class="dot"></span>支援内容</div>
+        </div>
+        <div class="body">
+          <div class="ac-label"><span class="num">02</span>AI活用の相談・壁打ち</div>
+          <h2 class="ac-title">迷ったときに、<br><span class="accent">すぐ相談</span>できる。</h2>
+          <p class="ac-text">「この業務にAIは使えるか」「どのツールを選ぶべきか」といった日々の疑問に、定例の場で答えます。必要に応じてリサーチを行い、判断材料をそろえてお返しします。</p>
+        </div>
+      </div>
+      <div class="ac-right">
+        <div class="ac-card">
+          <div class="tiles">
+            <div class="tile"><svg class="icon"><use href="#i-select"/></svg><span>ツール選定</span></div>
+            <div class="tile"><svg class="icon"><use href="#i-bulb"/></svg><span>活用アイデア</span></div>
+            <div class="tile"><svg class="icon"><use href="#i-search"/></svg><span>リサーチ</span></div>
+            <div class="tile"><svg class="icon"><use href="#i-shield"/></svg><span>社内ガイドライン</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 09 03 AI化へのシフト支援（Process Card Grid） ============ -->
+  <section class="slide" data-slide="9">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">SERVICE</div>
+        <div class="sec-jp"><span class="dot"></span>支援内容</div>
+      </div>
+      <div class="body">
+        <div class="ac-label is-center"><span class="num">03</span>AI化へのシフト支援</div>
+        <h2 class="page-title">小さく試して、<span class="accent">確実に広げる</span>。</h2>
+        <div class="pcards">
+          <div class="pcard">
+            <div class="pcard-en">STEP 01</div>
+            <h3 class="pcard-title">業務の<span class="accent">棚卸し</span></h3>
+            <p class="pcard-text">AIに任せられる業務と、<br>人が担う業務を切り分けます。</p>
+          </div>
+          <div class="pcard">
+            <div class="pcard-en">STEP 02</div>
+            <h3 class="pcard-title"><span class="accent">デモ版</span>で検証</h3>
+            <p class="pcard-text">簡単なデモ版をつくり、<br>効果と使い勝手を確かめます。</p>
+          </div>
+          <div class="pcard">
+            <div class="pcard-en">STEP 03</div>
+            <h3 class="pcard-title">導入・<span class="accent">定着</span></h3>
+            <p class="pcard-text">社内への展開と使い方の浸透まで伴走します。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10 伴走スタイル（Card Grid） ============ -->
+  <section class="slide" data-slide="10">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">STYLE</div>
+        <div class="sec-jp"><span class="dot"></span>関わり方</div>
+      </div>
+      <div class="body">
+        <h2 class="page-title">伴走<span class="accent">スタイル</span></h2>
+        <div class="cards cards-3">
+          <div class="card vcard">
+            <h3 class="card-title">定例ミーティング<br>（週1回・2時間）</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-calendar"/></svg></div>
+            <p class="card-text">御社に伺い、進捗と課題を整理して、次に取り組むことを一緒に決めます。オンラインでの実施も可能です。</p>
+          </div>
+          <div class="card vcard">
+            <h3 class="card-title">持ち帰り作業<br>（月16時間）</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-laptop"/></svg></div>
+            <p class="card-text">リサーチ、資料づくり、Wikiの整備、簡単なデモ版の開発を進めます。</p>
+          </div>
+          <div class="card vcard">
+            <h3 class="card-title">チャットでの<br>ご相談</h3>
+            <div class="vcard-visual"><svg class="icon"><use href="#i-chat"/></svg></div>
+            <p class="card-text">Slackなどで、定例を待たずに日々の疑問にお答えします。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11 成果物の例（Card Grid 3×2） ============ -->
+  <section class="slide" data-slide="11">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">OUTPUT</div>
+        <div class="sec-jp"><span class="dot"></span>関わり方</div>
+      </div>
+      <div class="body">
+        <h2 class="page-title"><span class="accent">成果物</span>の例</h2>
+        <div class="cards outputs">
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-road"/></svg></div><h3 class="card-title">AI活用ロードマップ</h3></div>
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-db"/></svg></div><h3 class="card-title">社内Wiki・<br>データベース</h3></div>
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-book"/></svg></div><h3 class="card-title">業務別の<br>AI活用マニュアル</h3></div>
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-shield"/></svg></div><h3 class="card-title">社内向け<br>AI利用ガイドライン</h3></div>
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-report"/></svg></div><h3 class="card-title">ツール比較・<br>リサーチレポート</h3></div>
+          <div class="card output"><div class="output-icon"><svg class="icon"><use href="#i-proto"/></svg></div><h3 class="card-title">デモ版<br>（プロトタイプ）</h3></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 12 私たち自身が、AIで働いています（Two-Column） ============ -->
+  <section class="slide" data-slide="12">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">OUR STRENGTH</div>
+        <div class="sec-jp"><span class="dot"></span>Geetの強み</div>
+      </div>
+      <div class="body">
+        <div class="two">
+          <div>
+            <h2 class="two-title">私たち自身が、<br><span class="accent">AIで働いています</span>。</h2>
+            <p class="two-text">Geetでは、提案資料の作成、議事録、見積もり、経理処理、サイトの分析まで、日々の業務をAIエージェントと分担しています。机上の知識ではなく、自社で使い込んで得た実践のノウハウをお届けします。</p>
+          </div>
+          <div class="usecase">
+            <div class="usecase-cap"><span class="dot"></span>自社での活用例</div>
+            <!-- ★自社活用例（仮）：原田さん記入後に li を差し替え。li を増減しても 2 列で自動的に並ぶ -->
+            <ul class="usecase-list">
+              <li><svg class="icon"><use href="#i-minutes"/></svg><span>議事録の自動作成</span></li>
+              <li><svg class="icon"><use href="#i-yen"/></svg><span>見積もりの作成</span></li>
+              <li><svg class="icon"><use href="#i-chart"/></svg><span>アクセス解析レポート</span></li>
+              <li><svg class="icon"><use href="#i-nodes"/></svg><span>Web制作の各工程</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 13 顧問期間の進め方（Flow） ============ -->
+  <section class="slide" data-slide="13">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">PROCESS</div>
+        <div class="sec-jp"><span class="dot"></span>顧問期間の進め方</div>
+      </div>
+      <div class="body">
+        <div class="flow">
+          <div class="flow-track" aria-hidden="true"></div>
+          <div class="flow-col">
+            <div class="flow-period">1ヶ月目</div>
+            <div class="flow-node"></div>
+            <div class="flow-card"><h3>現状把握</h3><p>業務と情報の棚卸し、<br>優先テーマの決定</p></div>
+          </div>
+          <div class="flow-col">
+            <div class="flow-period">2〜3ヶ月目</div>
+            <div class="flow-node"></div>
+            <div class="flow-card"><h3>基盤づくり・検証</h3><p>社内Wikiの整備、<br>デモ版による検証</p></div>
+          </div>
+          <div class="flow-col">
+            <div class="flow-period">4ヶ月目以降</div>
+            <div class="flow-node"></div>
+            <div class="flow-card"><h3>展開・定着</h3><p>社内展開、運用改善、<br>次のテーマへ</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 14 料金プラン（KPI） ============ -->
+  <section class="slide is-soft" data-slide="14">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">PRICE</div>
+        <div class="sec-jp"><span class="dot"></span>料金プラン</div>
+      </div>
+      <div class="body">
+        <div class="kpi">
+          <div>
+            <div class="kpi-price"><span class="kpi-pre">月額</span><span class="kpi-num">30</span><span class="kpi-unit">万円</span><span class="kpi-tax">（税別）</span></div>
+            <p class="kpi-note"><span class="dot"></span>最低契約期間は3ヶ月です。</p>
+          </div>
+          <div class="kpi-card">
+            <dl>
+              <div class="kpi-row"><dt>定例ミーティング</dt><dd><span class="em">週1回・2時間</span></dd></div>
+              <div class="kpi-row"><dt>持ち帰り作業</dt><dd><span class="em">月16時間</span><span class="sub">（リサーチ・資料作成・簡単なデモ版の開発など）</span></dd></div>
+              <div class="kpi-row"><dt>チャットでのご相談</dt><dd><span class="em">随時</span></dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 15 顧問に含まれるもの／別途お見積もりのもの（Comparison） ============ -->
+  <section class="slide" data-slide="15">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">PRICE</div>
+        <div class="sec-jp"><span class="dot"></span>顧問に含まれるもの／別途お見積もりのもの</div>
+      </div>
+      <div class="body">
+        <div class="compare compare-15">
+          <div class="ccard is-primary">
+            <div class="ccard-head">顧問に含まれるもの</div>
+            <ul class="ccard-list">
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>週1回・2時間の定例（相談・支援）</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>チャットでのご相談</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>データベース・社内Wikiの制作</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>定例に伴うリサーチ</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-check"/></svg></span>簡単なデモ版の開発</li>
+            </ul>
+          </div>
+          <div class="ccard is-sub">
+            <div class="ccard-head">別途お見積もり</div>
+            <ul class="ccard-list">
+              <li><span class="mark"><svg class="icon"><use href="#i-minus"/></svg></span>システム・アプリの本番開発</li>
+              <li><span class="mark"><svg class="icon"><use href="#i-minus"/></svg></span>外部ツール・AIサービスの利用料</li>
+            </ul>
+          </div>
+        </div>
+        <p class="note center">デモ版で効果を確かめたうえで、本番開発に進むかをご判断いただけます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 16 よくあるご質問（Standard） ============ -->
+  <section class="slide" data-slide="16">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">FAQ</div>
+        <div class="sec-jp"><span class="dot"></span>よくあるご質問</div>
+      </div>
+      <div class="body">
+        <div class="faq">
+          <div class="faq-row"><p class="faq-q"><span class="faq-mark">Q</span>AIの知識がなくても大丈夫ですか？</p><p class="faq-a"><span class="faq-mark">A</span><span>大丈夫です。基本的な使い方から、業務に合わせてご説明します。</span></p></div>
+          <div class="faq-row"><p class="faq-q"><span class="faq-mark">Q</span>定例はどこで行いますか？</p><p class="faq-a"><span class="faq-mark">A</span><span>御社に伺うのが基本です。ご希望に応じてオンラインでも実施します。</span></p></div>
+          <div class="faq-row"><p class="faq-q"><span class="faq-mark">Q</span>持ち帰り作業の16時間を超えそうな場合は？</p><p class="faq-a"><span class="faq-mark">A</span><span>事前にご相談のうえ、優先順位を一緒に決めます。大きな開発が必要な場合は別途お見積もりします。</span></p></div>
+          <div class="faq-row"><p class="faq-q"><span class="faq-mark">Q</span>デモ版と本番開発の違いは？</p><p class="faq-a"><span class="faq-mark">A</span><span>デモ版は効果や使い勝手を確かめるための簡易版です。実際の業務で使い続けるシステムは、本番開発として別途お見積もりします。</span></p></div>
+          <div class="faq-row"><p class="faq-q"><span class="faq-mark">Q</span>契約期間は決まっていますか？</p><p class="faq-a"><span class="faq-mark">A</span><span>最低3ヶ月からのご契約です。業務の棚卸しから検証までを一通り進めるために必要な期間としています。</span></p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 17 このあとの流れ（Standard） ============ -->
+  <section class="slide" data-slide="17">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-en">NEXT STEPS</div>
+        <div class="sec-jp"><span class="dot"></span>このあとの流れ</div>
+      </div>
+      <div class="body">
+        <div class="next-row">
+          <div class="next-card"><div class="next-no">01</div><h3>ヒアリング</h3><p>現在の業務と課題を<br>お伺いします。</p></div>
+          <span class="next-arrow" aria-hidden="true"></span>
+          <div class="next-card"><div class="next-no">02</div><h3>ご提案・ご契約</h3><p>優先テーマと進め方を<br>ご提案します。</p></div>
+          <span class="next-arrow" aria-hidden="true"></span>
+          <div class="next-card"><div class="next-no">03</div><h3>顧問スタート</h3><p>初回の定例から、<br>現状把握に着手します。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 18 Thank you（Closing） ============ -->
+  <section class="slide" data-slide="18" data-nopno>
+    <div class="closing">
+      <div class="closing-title">Thank you.</div>
+      <div class="closing-contact">株式会社Geet　｜　geet.co.jp</div>
+      <svg class="closing-logo" viewBox="0 0 354 100" role="img" aria-label="Geet"><use href="#geet-logo"/></svg>
+    </div>
+  </section>
+
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
